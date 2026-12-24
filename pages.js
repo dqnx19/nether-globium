@@ -6,6 +6,7 @@ import * as Popup from "https://web-ui.nether.click/components/js/Popup.js"
 import * as Main from "https://web-ui.nether.click/components/js/Main.js"
 import * as Image from "https://web-ui.nether.click/components/js/Image.js"
 import * as Header from "https://web-ui.nether.click/components/js/Header.js"
+import * as Footer from "https://web-ui.nether.click/components/js/Footer.js"
 
 App.useStyles();
 Cards.useStyles();
@@ -13,6 +14,7 @@ Popup.useStyles();
 Main.useStyles();
 Image.useStyles();
 Header.useStyles();
+Footer.useStyles();
 
 App.create({
     lang: "en",
@@ -28,6 +30,19 @@ Vorxel.createElement({
     element: "main",
     parent: App.getAppRoot()
 });
+
+Footer.create({
+    screens: [
+        {
+            image: "img/links-icons/home.svg",
+            onclick: () => { showHome() }
+        },
+        {
+            image: "img/links-icons/countries.svg",
+            onclick: () => { showCountries() }
+        }
+    ]
+})
 
 function showHome() {
     Vorxel.scrollUp();
