@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+	<defs>
+
+		<radialGradient id="ocean" cx="35%" cy="30%" r="70%">
+			<stop offset="0%" stop-color="#4facfe" />
+			<stop offset="100%" stop-color="#0b4ea2" />
+		</radialGradient>
+
+
+		<radialGradient id="shadow" cx="30%" cy="30%" r="75%">
+			<stop offset="60%" stop-color="#000000" stop-opacity="0" />
+			<stop offset="100%" stop-color="#001a33" stop-opacity="0.45" />
+		</radialGradient>
+
+
+		<clipPath id="globeClip">
+			<circle cx="32" cy="32" r="28" />
+		</clipPath>
+	</defs>
+
+
+	<circle cx="32" cy="32" r="28" fill="url(#ocean)" />
+
+
+	<g clip-path="url(#globeClip)">
+
+		<path fill="#43b551"
+			d="
+      M26 10 C32 8, 42 12, 46 18 C48 22, 44 26, 38 25 C34 24, 32 20, 28 21 C25 22, 22 18, 26 10 Z
+      M31 28 C37 26, 45 30, 46 37 C47 45, 40 53, 35 55 C32 56, 30 48, 30 42 C30 37, 25 34, 27 30 C28 29, 29 28, 31 28 Z
+      M4 22 C10 20, 18 23, 19 30 C20 36, 13 38, 15 46 C16 51, 10 54, 6 50 C2 44, 0 28, 4 22 Z
+      M49 14 C56 16, 62 24, 60 32 C58 37, 52 34, 51 28 C50 23, 47 18, 49 14 Z
+    " />
+
+
+		<g fill="#ffffff" opacity="0.65">
+			<rect x="10" y="14" width="16" height="4" rx="2" />
+			<rect x="36" y="34" width="18" height="4" rx="2" />
+			<rect x="18" y="48" width="14" height="3.5" rx="1.75" />
+		</g>
+
+
+		<circle cx="32" cy="32" r="28" fill="url(#shadow)" />
+	</g>
+</svg>
