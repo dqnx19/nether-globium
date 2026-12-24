@@ -55,7 +55,7 @@ function showHome() {
         cards: [
             {
                 onclick: () => showCountries(),
-                image: "",
+                image: "img/links-icons/countries.svg",
                 heading: "Countries"
             }
         ]
