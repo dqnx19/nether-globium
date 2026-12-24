@@ -21,6 +21,8 @@ App.create({
     theme: "dark"
 });
 
+Vorxel.setFavicon({ url: "img/icons/favicon.svg" })
+
 Header.create({
     parent: App.getAppRoot(),
     logo: ""
